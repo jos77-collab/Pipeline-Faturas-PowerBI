@@ -1,4 +1,6 @@
-FATURAS.PDF/
+FATURAS_PDF/
 PLANILHA_EXCEL.XLSX/
+DASH_PBI.PBIX/
 *.pdf
 *.xlsx
+*.pbix
