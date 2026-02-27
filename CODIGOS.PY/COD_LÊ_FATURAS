@@ -4,7 +4,7 @@ import pdfplumber
 import pandas as pd
 
 #csminhos
-pasta_origem = r"C:\Users\josem\OneDrive\Documentos\Faculdade\Cursos Extracurriculares\PROJETOS\PROJETO1_NOTAS_FISCAIS\FATURAS.PDF" 
+pasta_origem = r"C:\Users\josem\OneDrive\Documentos\Faculdade\Cursos Extracurriculares\PROJETOS\PROJETO1_NOTAS_FISCAIS\FATURAS_PDF" 
 nome_excel = r"C:\Users\josem\OneDrive\Documentos\Faculdade\Cursos Extracurriculares\PROJETOS\PROJETO1_NOTAS_FISCAIS\PLANILHA_EXCEL.XLSX\Faturas_Consolidadas.xlsx"
 
 #vazios primeiro
